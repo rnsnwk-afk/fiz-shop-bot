@@ -1,0 +1,8 @@
+aiogram>=3.20,<4
+aiohttp>=3.9,<4
+aiosqlite>=0.19,<1
+cryptography>=42,<51
+phonenumbers>=8.13
+python-dotenv>=1
+Telethon>=1.43.2,<2
+opentele2>=1.2.1,<2
