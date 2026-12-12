@@ -1,4 +1,21 @@
-# Fiz
+<div align="center">
+
+# Fiz Shop
+
+**Telegram-магазин: каталог, покупка и выдача, баланс, рефералы**
+
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
+![Telethon](https://img.shields.io/badge/Telethon-26A5E4?logo=telegram&logoColor=white)
+![aiohttp](https://img.shields.io/badge/aiohttp-2C5BB4?logo=aiohttp&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+<p align="center"><img src="main_menu_banner.png" width="720" alt="Fiz Shop"></p>
+
+## О проекте
 
 Telegram-магазин на Python. Проект содержит каталог товаров, сценарии покупки и выдачи, пополнение баланса, реферальные механики и административные инструменты.
 
