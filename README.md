@@ -1,21 +1,20 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Fiz Shop — Витрина товаров в Telegram">
+  </picture>
+</p>
 
-# Fiz Shop
+<p align="center">
+  <a href="#start"><img src="docs/readme/start-sky.svg" alt="Запуск" width="112"></a> &nbsp;
+  <a href="https://github.com/rnsnwk-afk/fiz-shop-bot/archive/refs/heads/main.zip"><img src="docs/readme/zip.svg" alt="Скачать ZIP" width="147"></a>
+</p>
 
-**Telegram-магазин: каталог, покупка и выдача, баланс, рефералы**
+<p align="center"><strong>Telegram-магазин: каталог, покупка и выдача, баланс, рефералы</strong></p>
 
-![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
-![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
-![Telethon](https://img.shields.io/badge/Telethon-26A5E4?logo=telegram&logoColor=white)
-![aiohttp](https://img.shields.io/badge/aiohttp-2C5BB4?logo=aiohttp&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+<p align="center"><sub>Python · aiogram 3 · Telethon · aiohttp · SQLite · <a href="LICENSE">View and Reference License</a></sub></p>
 
-</div>
-
-<p align="center"><img src="main_menu_banner.png" width="720" alt="Fiz Shop"></p>
-
-## О проекте
+## <a><img src="docs/readme/cart.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
 Telegram-магазин на Python. Проект содержит каталог товаров, сценарии покупки и выдачи, пополнение баланса, реферальные механики и административные инструменты.
 
@@ -23,7 +22,9 @@ Telegram-магазин на Python. Проект содержит катало�
 
 В коде предусмотрены Telegram Stars и внешние платёжные провайдеры. Для включения нужного способа оплаты добавьте его учётные данные в локальный `.env`. Пример переменных находится в [.env.example](.env.example).
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 ```bash
 python3 -m venv .venv
@@ -54,6 +55,17 @@ python main.py
 
 Проект опубликован по лицензии **View and Reference License**. Код можно просматривать и изучать для личных некоммерческих образовательных целей. Лицензия не разрешает копировать, изменять, распространять или использовать код в коммерческих продуктах без письменного разрешения правообладателя. Полный текст условий — в файле [LICENSE](LICENSE).
 
+<details>
+<summary>Баннер проекта</summary>
+
+<p align="center"><img src="main_menu_banner.png" width="720" alt="Fiz Shop"></p>
+
+</details>
+
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-sky.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
